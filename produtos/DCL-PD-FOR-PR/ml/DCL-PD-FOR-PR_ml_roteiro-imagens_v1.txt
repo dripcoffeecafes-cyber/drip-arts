@@ -4,22 +4,25 @@ DCL-PD-FOR-PR | MERCADO LIVRE | ORDEM DAS IMAGENS E O QUE CADA UMA MOSTRA
     Capa: só os sachês do anúncio sobre fundo branco, sem texto (regra do ML). Recortes da arte sobre a base lisa oficial.
 
 02  DCL-PD-FOR-PR_ml_02_como-pedir_v1.png
-    Como pedir em 3 passos, aviso amarelo "Na hora da compra: o pedido não tem prazo de produção." e todas as opções numeradas (fotos reais no mármore).
+    Como pedir em 3 passos, aviso amarelo "Na hora da compra: o pedido não tem prazo de produção." e todas as opções numeradas (mockups).
 
-03  DCL-PD-FOR-PR_ml_03_opcoes-01-02_v1.png
-    Opções 01 - Medicina (formatura-medicina_branco-premium_marmore_01.jpg) e 02 - Enfermagem (formatura-enfermagem_branco-premium_marmore_01.jpg): fotos reais lado a lado, com número, nome e material.
+03  DCL-PD-FOR-PR_ml_03_fotos-reais_v1.png
+    Card de fotos reais: os sachês impressos de todas as opções do anúncio, fotografados no mármore, em polaroides numeradas (Opção NN - Nome), selo amarelo "Fotos reais, sem retoque".
 
-04  DCL-PD-FOR-PR_ml_04_opcoes-03-04_v1.png
-    Opções 03 - Pedagogia (formatura-pedagogia_branco-premium_marmore_01.jpg) e 04 - Odontologia (formatura-odontologia_kraft-premium_marmore_01.jpg): fotos reais lado a lado, com número, nome e material.
+04  DCL-PD-FOR-PR_ml_04_opcoes-01-02_v1.png
+    Opções 01 - Medicina  e 02 - Enfermagem : mockups lado a lado, com número, nome e material.
 
-05  DCL-PD-FOR-PR_ml_05_opcoes-05-06_v1.png
-    Opções 05 - Medicina Veterinária (formatura-medicina-veterinaria_kraft-premium_marmore_01.jpg) e 06 - Fisioterapia (formatura-fisioterapia_kraft-premium_marmore_01.jpg): fotos reais lado a lado, com número, nome e material.
+05  DCL-PD-FOR-PR_ml_05_opcoes-03-04_v1.png
+    Opções 03 - Pedagogia  e 04 - Odontologia : mockups lado a lado, com número, nome e material.
 
-06  DCL-PD-FOR-PR_ml_06_para-quem-e_v1.png
-    Para quem é (formandos, comissão, pais e padrinhos, professores, festa) com foto real da mesa (formatura-fisioterapia_kraft-premium_jarra-graos_02.jpg).
+06  DCL-PD-FOR-PR_ml_06_opcoes-05-06_v1.png
+    Opções 05 - Medicina Veterinária  e 06 - Fisioterapia : mockups lado a lado, com número, nome e material.
 
-07  DCL-PD-FOR-PR_ml_07_preparo_v1.png
+07  DCL-PD-FOR-PR_ml_07_para-quem-e_v1.png
+    Para quem é (formandos, comissão, pais e padrinhos, professores, festa) com o mockup da opção fisioterapia.
+
+08  DCL-PD-FOR-PR_ml_08_preparo_v1.png
     Preparo em 3 passos sobre foto de drip na xícara (peça padrão dos anúncios da Drip).
 
-08  DCL-PD-FOR-PR_ml_08_cafe-e-ficha_v1.png
+09  DCL-PD-FOR-PR_ml_09_cafe-e-ficha_v1.png
     O café (laudo, origem única, produção artesanal, selo Região Vulcânica) e a ficha (kit de 50, sachê, café, torra, validade).
