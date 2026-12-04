@@ -19,7 +19,7 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Tipo de anúncio: Premium | fora do catálogo | Mercado Envios (Flex e Full desligados)
 - Garantia do vendedor: 30 dias
 - Kit: 50 sachês, uma arte e um nome. Anúncio único, sem variação.
-- Disponibilidade: definir no cadastro (suposição: 10 dias, como os personalizados, porque o nome é trocado e conferido antes de imprimir)
+- Disponibilidade: sem prazo de produção (decisão do responsável). O cliente manda os dados pelo chat na hora da compra; isso está na imagem 02, no topo da descrição e na mensagem pós-venda.
 - Preço: o da tabela
 - Imagens: 01 a 08 desta pasta, nessa ordem
 - Vídeo (Clips): DCL-PD-FOR-PR_ml_video_9x16_v1.mp4
@@ -27,14 +27,17 @@ CADASTRO (FICHA DO ANÚNCIO)
 
 DESCRIÇÃO (copiar daqui até a linha de fim)
 ---------------------------------------------------------------------------
+ATENÇÃO: ESTE PRODUTO NÃO TEM PRAZO DE PRODUÇÃO. No momento da compra, mande pelo chat do pedido o número da opção, o nome do formando e a data da formatura.
+
 DRIP COFFEE DE FORMATURA: UM CAFÉ PARA CADA CURSO
 
 Cada arte transforma um documento que só quem é da área reconhece em lembrança de formatura, com um café especial dentro. Você escolhe o modelo do curso e a gente imprime com o nome do formando e a data da formatura.
 
 COMO PEDIR (IMPORTANTE)
-1. Escolha a opção nas fotos.
-2. Logo depois da compra, mande pelo chat do pedido: o número da opção, o nome do formando (como deve aparecer no sachê) e a data da formatura.
-3. Conferimos os dados com você e imprimimos só depois do seu ok por escrito no chat.
+Este produto não tem prazo de produção: mande os dados pelo chat do pedido no momento da compra.
+1. Escolha a opção nas fotos (cada modelo tem um número).
+2. Assim que comprar, mande pelo chat do pedido: o número da opção, o nome do formando (como deve aparecer no sachê) e a data da formatura.
+3. Imprimimos exatamente como você escrever e enviamos. Confira a grafia antes de mandar.
 Exemplo de mensagem: Opção 02 · Ana Ribeiro · 12.12.2026.
 O nome e a data que aparecem nas fotos são de exemplo e são trocados pelos seus. O resto da arte vai como na foto. Uma arte e um nome por kit.
 
@@ -82,9 +85,9 @@ FIM DA DESCRIÇÃO
 
 
 MENSAGEM PÓS-VENDA
-Olá! Obrigado pela compra ☕ Para colocarmos o seu pedido em produção, responda esta mensagem com o número da opção, o nome do formando (como deve aparecer no sachê) e a data da formatura, assim:
+Olá! Obrigado pela compra ☕ Para o seu pedido seguir, responda esta mensagem com o número da opção, o nome do formando (como deve aparecer no sachê) e a data da formatura, assim:
 Opção 02 / Ana Ribeiro / 12.12.2026
-Assim que recebermos, conferimos tudo com você e só imprimimos depois do seu ok por escrito aqui no chat.
+Este pedido não tem prazo de produção: mande agora para não atrasar o envio. Imprimimos exatamente como você escrever, então confira a grafia.
 
 
 RESPOSTAS PRONTAS (perguntas frequentes)
@@ -93,7 +96,7 @@ P: Como escolho o modelo?
 R: Veja as opções numeradas nas fotos. Depois da compra, é só mandar pelo chat do pedido o número da opção, o nome e a data.
 
 P: Posso trocar o nome e a data?
-R: Sim. O nome e a data das fotos são de exemplo. A gente imprime com os seus, depois de conferir com você aqui no chat.
+R: Sim. O nome e a data das fotos são de exemplo. A gente imprime com os seus, exatamente como você escrever no chat.
 
 P: Dá para colocar um nome diferente em cada sachê?
 R: Cada kit de 50 sai com uma arte e um nome. Para nomes diferentes, é preciso um kit para cada.
@@ -101,8 +104,8 @@ R: Cada kit de 50 sai com uma arte e um nome. Para nomes diferentes, é preciso 
 P: Dá para mudar a frase ou o desenho?
 R: Nas artes prontas trocamos o nome e a data. Para uma arte do seu jeito, temos o drip personalizado em outros anúncios da loja.
 
-P: E se eu esquecer de mandar os dados?
-R: Sem problema: a gente pergunta por aqui. O pedido só entra em produção depois que você confirmar a opção, o nome e a data.
+P: Quando preciso mandar os dados?
+R: No momento da compra, pelo chat do pedido. Este produto não tem prazo de produção, então o envio sai assim que recebermos a opção, o nome e a data.
 
 P: Quantos sachês vêm?
 R: 50 sachês, todos com a mesma arte e o mesmo nome, cada um selado individualmente.

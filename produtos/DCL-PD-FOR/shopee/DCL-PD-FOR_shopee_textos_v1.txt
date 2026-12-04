@@ -26,7 +26,7 @@ CADASTRO (FICHA DO ANÚNCIO)
   Opção 09 - Fisioterapia  (Kraft Premium; imagem: variacoes/DCL-PD-FOR_shopee_opcao-09_fisioterapia_v1.jpg)
 - Preço por opção: o da tabela (Kraft 10x12 com o preço do Kraft Clássico; Kraft Premium e Branco Premium com o preço do premium)
 - Kit: 50 sachês por pedido, uma arte e um nome.
-- Prazo de preparação (encomenda): definir no cadastro (suposição: o mesmo dos personalizados)
+- Prazo de preparação (encomenda): o mesmo dos outros anúncios da Drip na Shopee (decisão do responsável).
 - Imagens: 01 a 08 desta pasta, nessa ordem; imagens das opções na pasta variacoes
 - Vídeo: DCL-PD-FOR_shopee_video_1x1_v1.mp4
 
@@ -91,7 +91,7 @@ FIM DA DESCRIÇÃO
 
 
 MENSAGEM PÓS-VENDA
-Olá! Obrigado pela compra ☕ Para colocarmos o seu pedido em produção, responda esta mensagem com a opção (modelo), o nome do formando (como deve aparecer no sachê) e a data da formatura, assim:
+Olá! Obrigado pela compra ☕ Para o seu pedido seguir, responda esta mensagem com a opção (modelo), o nome do formando (como deve aparecer no sachê) e a data da formatura, assim:
 Opção 02 / Ana Ribeiro / 12.12.2026
 Assim que recebermos, conferimos tudo com você e só imprimimos depois do seu ok por escrito aqui no chat.
 

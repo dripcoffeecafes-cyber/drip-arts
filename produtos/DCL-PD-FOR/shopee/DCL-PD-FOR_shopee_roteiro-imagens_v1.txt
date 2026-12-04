@@ -1,0 +1,27 @@
+DCL-PD-FOR | SHOPEE | ORDEM DAS IMAGENS E O QUE CADA UMA MOSTRA
+
+01  DCL-PD-FOR_shopee_01_capa_v1.jpg
+    Capa com chamada e os sachês do tema (recortes da arte sobre a base lisa oficial).
+
+02  DCL-PD-FOR_shopee_02_como-pedir_v1.jpg
+    Como pedir em 3 passos, aviso amarelo "Logo depois da compra, pelo chat do pedido." e todas as opções numeradas (fotos reais no mármore).
+
+03  DCL-PD-FOR_shopee_03_para-quem-e_v1.jpg
+    Para quem é (formandos, comissão, pais e padrinhos, professores, festa) com foto real da mesa (formatura-medicina_branco-premium_jarra-graos_01.jpg).
+
+04  DCL-PD-FOR_shopee_04_modelos-kraft-classico_v1.jpg
+    Modelos em Kraft Clássico: Direito, Administração, Sistemas de Informação (fotos reais no mármore), com o número de cada opção.
+
+05  DCL-PD-FOR_shopee_05_modelos-branco-premium_v1.jpg
+    Modelos em Branco Premium: Medicina, Enfermagem, Pedagogia (fotos reais no mármore), com o número de cada opção.
+
+06  DCL-PD-FOR_shopee_06_modelos-kraft-premium_v1.jpg
+    Modelos em Kraft Premium: Odontologia, Medicina Veterinária, Fisioterapia (fotos reais no mármore), com o número de cada opção.
+
+07  DCL-PD-FOR_shopee_07_preparo_v1.jpg
+    Preparo em 3 passos sobre foto de drip na xícara (peça padrão dos anúncios da Drip).
+
+08  DCL-PD-FOR_shopee_08_cafe-e-ficha_v1.jpg
+    O café (laudo, origem única, produção artesanal, selo Região Vulcânica) e a ficha (kit de 50, sachê, café, torra, validade).
+
+Imagens das opções (variação Modelo), pasta variacoes: uma por opção, com a foto real do sachê impresso, o número, o nome e o material.
