@@ -22,6 +22,6 @@ DCL-PD-CAF | SHOPEE | ORDEM DAS IMAGENS (padrão Visual London)
     Modelos em Kraft premium 10x15: Foco, Força e Café, Formulário Mineiro, Passa um Café, Sô, Receita de um Dia Bão, Tá Bão (mockups com o número de cada opção).
 
 08  DCL-PD-CAF_shopee_08_cafe-e-ficha_v2.jpg
-    O café e a ficha: 50 sachês por kit, laudo, origem única e a ficha técnica.
+    O café e a ficha: sachês por kit, laudo, origem única e a ficha técnica.
 
 Imagens das opções (variação Modelo), pasta variacoes: número grande na cor do material, mockup da arte, nome e material.
