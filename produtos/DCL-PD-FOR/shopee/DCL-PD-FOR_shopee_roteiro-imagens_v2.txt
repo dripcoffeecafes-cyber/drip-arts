@@ -1,0 +1,30 @@
+DCL-PD-FOR | SHOPEE | ORDEM DAS IMAGENS (padrão Visual London)
+
+01  DCL-PD-FOR_shopee_01_capa_v2.jpg
+    Capa: chamada "escolha um número", os sachês em leque e os números das opções na cor de cada material.
+
+02  DCL-PD-FOR_shopee_02_como-pedir_v2.jpg
+    Como pedir: o que mandar no chat, aviso em faixa laranja e todas as opções numeradas (mockups).
+
+03  DCL-PD-FOR_shopee_03_fotos-reais_v2.jpg
+    Fotos reais, sem retoque: as duas melhores fotos de cena do anúncio, com número, nome e material.
+
+04  DCL-PD-FOR_shopee_04_para-quem-e_v2.jpg
+    Para quem é: a lista de quem pede o kit, com o mockup de uma opção.
+
+05  DCL-PD-FOR_shopee_05_modelos-kc_v2.jpg
+    Modelos em Kraft 10x12: Direito, Administração, Sistemas de Informação (mockups com o número de cada opção).
+
+06  DCL-PD-FOR_shopee_06_modelos-bp_v2.jpg
+    Modelos em Branco premium 10x15: Medicina, Enfermagem, Pedagogia (mockups com o número de cada opção).
+
+07  DCL-PD-FOR_shopee_07_modelos-kp_v2.jpg
+    Modelos em Kraft premium 10x15: Odontologia, Medicina Veterinária, Fisioterapia (mockups com o número de cada opção).
+
+08  DCL-PD-FOR_shopee_08_preparo_v2.jpg
+    Preparo: foto do drip na xícara e os 3 passos numerados.
+
+09  DCL-PD-FOR_shopee_09_cafe-e-ficha_v2.jpg
+    O café e a ficha: 50 sachês por kit, laudo, origem única e a ficha técnica.
+
+Imagens das opções (variação Modelo), pasta variacoes: número grande na cor do material, mockup da arte, nome e material.

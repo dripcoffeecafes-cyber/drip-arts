@@ -1,0 +1,28 @@
+DCL-PD-FOR-PR | MERCADO LIVRE | ORDEM DAS IMAGENS (padrão Visual London)
+
+01  DCL-PD-FOR-PR_ml_01_capa_v2.png
+    Capa: só os sachês do anúncio sobre fundo branco, sem texto (regra do ML). Recortes da arte sobre a base lisa oficial.
+
+02  DCL-PD-FOR-PR_ml_02_como-pedir_v2.png
+    Como pedir: o que mandar no chat, aviso em faixa laranja e todas as opções numeradas (mockups).
+
+03  DCL-PD-FOR-PR_ml_03_fotos-reais_v2.png
+    Fotos reais, sem retoque: as duas melhores fotos de cena do anúncio, com número, nome e material.
+
+04  DCL-PD-FOR-PR_ml_04_opcoes-01-02_v2.png
+    Opções 01 - Medicina e 02 - Enfermagem: mockups com o número embaixo.
+
+05  DCL-PD-FOR-PR_ml_05_opcoes-03-04_v2.png
+    Opções 03 - Pedagogia e 04 - Odontologia: mockups com o número embaixo.
+
+06  DCL-PD-FOR-PR_ml_06_opcoes-05-06_v2.png
+    Opções 05 - Medicina Veterinária e 06 - Fisioterapia: mockups com o número embaixo.
+
+07  DCL-PD-FOR-PR_ml_07_para-quem-e_v2.png
+    Para quem é: a lista de quem pede o kit, com o mockup de uma opção.
+
+08  DCL-PD-FOR-PR_ml_08_preparo_v2.png
+    Preparo: foto do drip na xícara e os 3 passos numerados.
+
+09  DCL-PD-FOR-PR_ml_09_cafe-e-ficha_v2.png
+    O café e a ficha: 50 sachês por kit, laudo, origem única e a ficha técnica.
