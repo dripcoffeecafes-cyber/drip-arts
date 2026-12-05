@@ -14,7 +14,7 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Peso por sachê: 10 g
 - Torra: média
 - Descafeinado: não
-- Variação: nome "Modelo", com as opções abaixo (mesmo texto das fotos; se a Shopee recusar pelo tamanho, use só "01 Direito", "02 Administração"...):
+- Variação: nome "Modelo", com as opções abaixo (mesmo texto das fotos; se a Shopee recusar pelo tamanho, use só o número e o nome, como "01 Direito"):
   Opção 01 - Direito  (Kraft Clássico; imagem: variacoes/DCL-PD-FOR_shopee_opcao-01_direito_v2.jpg)
   Opção 02 - Administração  (Kraft Clássico; imagem: variacoes/DCL-PD-FOR_shopee_opcao-02_administracao_v2.jpg)
   Opção 03 - Sistemas de Informação  (Kraft Clássico; imagem: variacoes/DCL-PD-FOR_shopee_opcao-03_sistemas-de-informacao_v2.jpg)
@@ -78,7 +78,7 @@ COMO PREPARAR
 
 FICHA TÉCNICA
 - Kit com 50 sachês, todos com a mesma arte e o mesmo nome.
-- Sachê premium de 10 x 15 cm (kraft ou branco, conforme a opção), com filtro interno.
+- Sachê kraft de 10 x 12 cm ou premium de 10 x 15 cm, conforme a opção, com filtro interno.
 - 10 g de café 100% arábica por sachê, moído para drip, torra média.
 - Validade: 6 meses.
 
@@ -91,7 +91,7 @@ FIM DA DESCRIÇÃO
 
 
 MENSAGEM PÓS-VENDA
-Olá! Obrigado pela compra ☕ Para o seu pedido seguir, responda esta mensagem com a opção (modelo), o nome do formando (como deve aparecer no sachê) e a data da formatura, assim:
+Olá! Obrigado pela compra ☕ Para o seu pedido seguir, responda esta mensagem com a opção (modelo), o nome do formando e a data da formatura, assim:
 Opção 02 / Ana Ribeiro / 12.12.2026
 Assim que recebermos, conferimos tudo com você e só imprimimos depois do seu ok por escrito aqui no chat.
 

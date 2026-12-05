@@ -1,0 +1,27 @@
+DCL-PD-CAF | SHOPEE | ORDEM DAS IMAGENS (padrão Visual London)
+
+01  DCL-PD-CAF_shopee_01_capa_v2.jpg
+    Capa em fundo branco: chamada "escolha um número", os sachês em leque e os números das opções na cor de cada material.
+
+02  DCL-PD-CAF_shopee_02_como-pedir_v2.jpg
+    Como pedir: o que mandar no chat, aviso em faixa laranja e todas as opções numeradas (mockups).
+
+03  DCL-PD-CAF_shopee_03_fotos-reais_v2.jpg
+    Fotos reais, sem retoque: as duas melhores fotos de cena do anúncio, com número, nome e material.
+
+04  DCL-PD-CAF_shopee_04_para-quem-e_v2.jpg
+    Para quem é: a lista de quem pede o kit, com o mockup de uma opção.
+
+05  DCL-PD-CAF_shopee_05_modelos-kc_v2.jpg
+    Modelos em Kraft 10x12: Café, Café e Mais Café, Elementos Essenciais (mockups com o número de cada opção).
+
+06  DCL-PD-CAF_shopee_06_modelos-bp_v2.jpg
+    Modelos em Branco premium 10x15: Agenda da Semana, C de Café, Café é Vida, Estudo Científico, Uai, Sô (mockups com o número de cada opção).
+
+07  DCL-PD-CAF_shopee_07_modelos-kp_v2.jpg
+    Modelos em Kraft premium 10x15: Foco, Força e Café, Formulário Mineiro, Passa um Café, Sô, Receita de um Dia Bão, Tá Bão (mockups com o número de cada opção).
+
+08  DCL-PD-CAF_shopee_08_cafe-e-ficha_v2.jpg
+    O café e a ficha: 50 sachês por kit, laudo, origem única e a ficha técnica.
+
+Imagens das opções (variação Modelo), pasta variacoes: número grande na cor do material, mockup da arte, nome e material.
