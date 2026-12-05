@@ -49,7 +49,7 @@ Pode levar logo, nome, frase ou data. O fundo é sempre o próprio kraft: não f
 Quer impressão colorida ou mais espaço para a arte? Veja a nossa linha Premium 10 x 15 cm, em kraft ou branco.
 
 O CAFÉ
-100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 6 meses.
+100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 12 meses.
 
 COMO PREPARAR
 Sem cafeteira: abra o sachê, encaixe as abas na borda da xícara, despeje água quente aos poucos e aguarde coar.
@@ -103,7 +103,7 @@ PRETO OU COLORIDO, PELO MESMO PREÇO
 Impressão direta na embalagem, sem etiqueta ou adesivo. A cor vai na sua logo, no nome, na frase ou na ilustração. O fundo é sempre o próprio kraft: não fazemos fundo colorido nem foto ou arte cobrindo o sachê.
 
 O CAFÉ
-100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 6 meses.
+100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 12 meses.
 
 COMO PREPARAR
 Sem cafeteira: abra o sachê, encaixe as abas na borda da xícara, despeje água quente aos poucos e aguarde coar.
@@ -157,7 +157,7 @@ PRETO OU COLORIDO, PELO MESMO PREÇO
 Impressão direta na embalagem, sem etiqueta ou adesivo. A cor vai na sua logo, no nome, na frase ou na ilustração. O fundo é sempre o próprio branco do sachê: não fazemos fundo colorido nem foto ou arte cobrindo o sachê.
 
 O CAFÉ
-100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 6 meses.
+100% arábica, torra média, moído na medida para drip. 10 g por sachê. Validade de 12 meses.
 
 COMO PREPARAR
 Sem cafeteira: abra o sachê, encaixe as abas na borda da xícara, despeje água quente aos poucos e aguarde coar.
