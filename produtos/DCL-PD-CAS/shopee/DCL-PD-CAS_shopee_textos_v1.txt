@@ -15,19 +15,19 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Torra: média
 - Descafeinado: não
 - Variação: nome "Modelo", com as opções abaixo (mesmo texto das fotos; se a Shopee recusar pelo tamanho, use só o número e o nome, como "01 Ramo de Cafeeiro"):
-  Opção 01 - Ramo de Cafeeiro  (Kraft Clássico; imagem: variacoes/DCL-PD-CAS_shopee_opcao-01_ramo-de-cafeeiro_v2.jpg)
-  Opção 02 - Chuva de Grãos  (Branco Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-02_chuva-de-graos_v2.jpg)
-  Opção 03 - Votos  (Branco Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-03_votos_v2.jpg)
-  Opção 04 - Guirlanda de Florada  (Branco Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-04_guirlanda-de-florada_v2.jpg)
-  Opção 05 - Pombinhos  (Branco Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-05_pombinhos_v2.jpg)
-  Opção 06 - Chuva de Grãos  (Kraft Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-06_chuva-de-graos_v2.jpg)
-  Opção 07 - Votos  (Kraft Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-07_votos_v2.jpg)
-  Opção 08 - Guirlanda de Florada  (Kraft Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-08_guirlanda-de-florada_v2.jpg)
-  Opção 09 - Pombinhos  (Kraft Premium; imagem: variacoes/DCL-PD-CAS_shopee_opcao-09_pombinhos_v2.jpg)
+  Opção 01 - Ramo de Cafeeiro  (Kraft Clássico; imagem: Opções/DCL-PD-CAS_shopee_opcao-01_ramo-de-cafeeiro_v2.jpg)
+  Opção 02 - Chuva de Grãos  (Branco Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-02_chuva-de-graos_v2.jpg)
+  Opção 03 - Votos  (Branco Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-03_votos_v2.jpg)
+  Opção 04 - Guirlanda de Florada  (Branco Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-04_guirlanda-de-florada_v2.jpg)
+  Opção 05 - Pombinhos  (Branco Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-05_pombinhos_v2.jpg)
+  Opção 06 - Chuva de Grãos  (Kraft Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-06_chuva-de-graos_v2.jpg)
+  Opção 07 - Votos  (Kraft Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-07_votos_v2.jpg)
+  Opção 08 - Guirlanda de Florada  (Kraft Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-08_guirlanda-de-florada_v2.jpg)
+  Opção 09 - Pombinhos  (Kraft Premium; imagem: Opções/DCL-PD-CAS_shopee_opcao-09_pombinhos_v2.jpg)
 - Preço por opção: o da tabela (Kraft 10x12 com o preço do Kraft Clássico; Kraft Premium e Branco Premium com o preço do premium)
 - Kit: 50 sachês por pedido, uma arte e um casal.
 - Prazo de preparação (encomenda): o mesmo dos outros anúncios da Drip na Shopee (decisão do responsável).
-- Imagens: 01 a 08 desta pasta, nessa ordem; imagens das opções na pasta variacoes
+- Imagens: 01 a 08 desta pasta, nessa ordem; imagens das opções na pasta Opções
 - Vídeo: DCL-PD-CAS_shopee_video_1x1_v1.mp4
 
 
