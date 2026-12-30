@@ -1,7 +1,7 @@
 DRIP PITÁGORAS (DCL-PD-VIR01-BP) | MERCADO LIVRE | TEXTOS PRONTOS PARA COLAR (v4, 30/12/2026)
 ==========================================================================
 Mudanças da v2: kit fechado em 20 sachês, prazo de preparação de 2 dias úteis e "presente barato" retirado do texto.
-Mudanças da v4: café com mais de 80 pontos (SCA) e validade de 12 meses.
+Mudanças da v4: café com mais de 80 pontos (SCA) e validade de 12 meses; sem prazo de produção.
 
 TÍTULO (57 de 60 caracteres)
 Drip Coffee Presente Engraçado Pitágoras Professor Exatas
@@ -21,9 +21,8 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Tipo de anúncio: Premium | fora do catálogo | Mercado Envios (Flex e Full desligados)
 - Garantia do vendedor: 30 dias
 - Kit: 20 sachês (mínimo da arte pronta)
-- Prazo de preparação: 2 dias úteis (igual à arte pronta no site)
+- Disponibilidade: sem prazo de produção (decisão do responsável). Produto pronto: o cliente não precisa mandar nada no chat.
 - Preço: o da tabela
-- Estoque e disponibilidade (pronta entrega ou sob encomenda): definir no cadastro
 - Imagens: 01 a 08 desta pasta, nessa ordem
 - Vídeo (Clips): DCL-PD-VIR01-BP_ml_video_9x16_v1.mp4
 
