@@ -10,7 +10,7 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Marca: Drip Coffee Label
 - SKU principal: DCL-PD-CAFCIE
 - País Brasil, café moído, pó, sachê, temperatura ambiente; produto personalizado: não
-- Variação 1, "Modelo" (imagens na pasta variacoes): 01 Elementos Essenciais; 02 Estudo Científico
+- Variação 1, "Modelo" (imagens na pasta variacoes): Elementos Essenciais; Estudo Científico
 - Variação 2, "Quantidade": 20, 30, 40 ou 50 unidades
 - Sob encomenda: não (regra do responsável: arte pronta sem prazo de produção)
 - Preço: o da tabela
@@ -26,14 +26,14 @@ DRIP COFFEE CIÊNCIA E QUÍMICA: 2 ARTES PARA QUEM VIVE DE DADOS E CAFÉ
 
 Cálcio e Ferro da tabela periódica formando CaFe, ou o gráfico de xícaras por bom humor: "Dados não mentem." Você escolhe a arte e ela vai exatamente como na foto.
 
-COMO PEDIR
-1. Escolha a arte na variação "Modelo": o número é o mesmo das fotos.
+COMO COMPRAR
+1. Escolha a arte na opção "Modelo", pela foto e pelo nome.
 2. Escolha a quantidade: 20, 30, 40 ou 50 sachês.
-3. Finalize a compra. A arte vai exatamente como na foto, sem nome nem data.
+3. Finalize a compra. Não precisa mandar nada pelo chat: a arte vai exatamente como na foto, sem nome nem data.
 
 AS ARTES
-01 - Elementos Essenciais (kraft de 10 x 12 cm): Cálcio (Ca) e Ferro (Fe) como na tabela periódica, formando "CaFe": "Elementos essenciais do dia."
-02 - Estudo Científico (branco premium de 10 x 15 cm): Estudo científico nº 1: gráfico de xícaras por bom humor. "Dados não mentem."
+- Elementos Essenciais (kraft de 10 x 12 cm): Cálcio (Ca) e Ferro (Fe) como na tabela periódica, formando "CaFe": "Elementos essenciais do dia."
+- Estudo Científico (branco premium de 10 x 15 cm): Estudo científico nº 1: gráfico de xícaras por bom humor. "Dados não mentem."
 
 POR QUE ESSE DRIP É DIFERENTE
 - Impressão direta na embalagem, em preto no kraft de 10 x 12 e colorida no premium.
@@ -77,7 +77,7 @@ Olá! Obrigado pela compra ☕ O seu kit sai com a arte da opção escolhida, ig
 RESPOSTAS PRONTAS (perguntas frequentes)
 
 P: Como escolho a arte?
-R: Na variação "Modelo": o número é o mesmo das fotos.
+R: Na hora da compra, na opção "Modelo": toque na foto da arte que você quer.
 
 P: Dá para colocar nome ou mudar a frase?
 R: Estas artes vão exatamente como na foto. Para uma arte com o seu nome ou a sua marca, temos o drip personalizado em outros anúncios da loja.

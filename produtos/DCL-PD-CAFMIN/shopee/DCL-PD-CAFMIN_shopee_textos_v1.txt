@@ -10,7 +10,7 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Marca: Drip Coffee Label
 - SKU principal: DCL-PD-CAFMIN
 - País Brasil, café moído, pó, sachê, temperatura ambiente; produto personalizado: não
-- Variação 1, "Modelo" (imagens na pasta variacoes): 01 Uai, Sô; 02 Passa um Café, Sô; 03 Tá Bão; 04 Receita de um Dia Bão; 05 Formulário Mineiro
+- Variação 1, "Modelo" (imagens na pasta variacoes): Uai, Sô; Passa um Café, Sô; Tá Bão; Receita de um Dia Bão; Formulário Mineiro
 - Variação 2, "Quantidade": 20, 30, 40 ou 50 unidades
 - Sob encomenda: não (regra do responsável: arte pronta sem prazo de produção)
 - Preço: o da tabela
@@ -26,17 +26,17 @@ DRIP COFFEE MINEIRO: 5 ARTES COM SOTAQUE DE MINAS
 
 Uai, sô, cadê o café? Cinco artes em mineirês, com café especial do Sul de Minas dentro. Você escolhe a arte e ela vai exatamente como na foto.
 
-COMO PEDIR
-1. Escolha a arte na variação "Modelo": o número é o mesmo das fotos.
+COMO COMPRAR
+1. Escolha a arte na opção "Modelo", pela foto e pelo nome.
 2. Escolha a quantidade: 20, 30, 40 ou 50 sachês.
-3. Finalize a compra. A arte vai exatamente como na foto, sem nome nem data.
+3. Finalize a compra. Não precisa mandar nada pelo chat: a arte vai exatamente como na foto, sem nome nem data.
 
 AS ARTES
-01 - Uai, Sô (branco premium de 10 x 15 cm): Letra de máquina de escrever, em mineirês: "Uai, sô. Cadê o café?"
-02 - Passa um Café, Sô (kraft premium de 10 x 15 cm): Convite para a conversa, com xícara e ramos: "Passa um café, sô, que a prosa é longa."
-03 - Tá Bão (kraft premium de 10 x 15 cm): Letra grande com sotaque mineiro: "tá bão", e embaixo "com café, fica bão demais da conta."
-04 - Receita de um Dia Bão (kraft premium de 10 x 15 cm): Receita de um dia bão: 10 g de café, 150 ml de água quente, 1 pausa e 0 pressa. "Modo de preparo: sem pressa."
-05 - Formulário Mineiro (kraft premium de 10 x 15 cm): Formulário com caixinhas: "Ocê aceita um cafezim?", com a resposta marcada e um "óbvio!"
+- Uai, Sô (branco premium de 10 x 15 cm): Letra de máquina de escrever, em mineirês: "Uai, sô. Cadê o café?"
+- Passa um Café, Sô (kraft premium de 10 x 15 cm): Convite para a conversa, com xícara e ramos: "Passa um café, sô, que a prosa é longa."
+- Tá Bão (kraft premium de 10 x 15 cm): Letra grande com sotaque mineiro: "tá bão", e embaixo "com café, fica bão demais da conta."
+- Receita de um Dia Bão (kraft premium de 10 x 15 cm): Receita de um dia bão: 10 g de café, 150 ml de água quente, 1 pausa e 0 pressa. "Modo de preparo: sem pressa."
+- Formulário Mineiro (kraft premium de 10 x 15 cm): Formulário com caixinhas: "Ocê aceita um cafezim?", com a resposta marcada e um "óbvio!"
 
 POR QUE ESSE DRIP É DIFERENTE
 - Impressão direta na embalagem premium, colorida.
@@ -80,7 +80,7 @@ Olá! Obrigado pela compra ☕ O seu kit sai com a arte da opção escolhida, ig
 RESPOSTAS PRONTAS (perguntas frequentes)
 
 P: Como escolho a arte?
-R: Na variação "Modelo": o número é o mesmo das fotos.
+R: Na hora da compra, na opção "Modelo": toque na foto da arte que você quer.
 
 P: Dá para colocar nome ou mudar a frase?
 R: Estas artes vão exatamente como na foto. Para uma arte com o seu nome ou a sua marca, temos o drip personalizado em outros anúncios da loja.

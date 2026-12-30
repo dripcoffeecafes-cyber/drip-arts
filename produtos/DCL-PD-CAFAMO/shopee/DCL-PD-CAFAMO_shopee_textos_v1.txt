@@ -10,7 +10,7 @@ CADASTRO (FICHA DO ANÚNCIO)
 - Marca: Drip Coffee Label
 - SKU principal: DCL-PD-CAFAMO
 - País Brasil, café moído, pó, sachê, temperatura ambiente; produto personalizado: não
-- Variação 1, "Modelo" (imagens na pasta variacoes): 01 Café é Vida; 02 Café, Café e Mais Café; 03 C de Café
+- Variação 1, "Modelo" (imagens na pasta variacoes): Café é Vida; Café, Café e Mais Café; C de Café
 - Variação 2, "Quantidade": 20, 30, 40 ou 50 unidades
 - Sob encomenda: não (regra do responsável: arte pronta sem prazo de produção)
 - Preço: o da tabela
@@ -26,15 +26,15 @@ DRIP COFFEE AMO CAFÉ: 3 ARTES PARA QUEM NÃO VIVE SEM
 
 "Café é vida", "café & café & mais café" ou o C que vira café, calma e casa. Você escolhe a arte e ela vai exatamente como na foto.
 
-COMO PEDIR
-1. Escolha a arte na variação "Modelo": o número é o mesmo das fotos.
+COMO COMPRAR
+1. Escolha a arte na opção "Modelo", pela foto e pelo nome.
 2. Escolha a quantidade: 20, 30, 40 ou 50 sachês.
-3. Finalize a compra. A arte vai exatamente como na foto, sem nome nem data.
+3. Finalize a compra. Não precisa mandar nada pelo chat: a arte vai exatamente como na foto, sem nome nem data.
 
 AS ARTES
-01 - Café é Vida (branco premium de 10 x 15 cm): Letra pincelada em vermelho e laranja, com xícara fumegante: "Café é vida."
-02 - Café, Café e Mais Café (kraft de 10 x 12 cm): Tipografia em bloco, só texto: "café & café & mais café."
-03 - C de Café (branco premium de 10 x 15 cm): Um C grande que forma café, calma, casa e cafuné: "Tudo começa com C."
+- Café é Vida (branco premium de 10 x 15 cm): Letra pincelada em vermelho e laranja, com xícara fumegante: "Café é vida."
+- Café, Café e Mais Café (kraft de 10 x 12 cm): Tipografia em bloco, só texto: "café & café & mais café."
+- C de Café (branco premium de 10 x 15 cm): Um C grande que forma café, calma, casa e cafuné: "Tudo começa com C."
 
 POR QUE ESSE DRIP É DIFERENTE
 - Impressão direta na embalagem, em preto no kraft de 10 x 12 e colorida no premium.
@@ -78,7 +78,7 @@ Olá! Obrigado pela compra ☕ O seu kit sai com a arte da opção escolhida, ig
 RESPOSTAS PRONTAS (perguntas frequentes)
 
 P: Como escolho a arte?
-R: Na variação "Modelo": o número é o mesmo das fotos.
+R: Na hora da compra, na opção "Modelo": toque na foto da arte que você quer.
 
 P: Dá para colocar nome ou mudar a frase?
 R: Estas artes vão exatamente como na foto. Para uma arte com o seu nome ou a sua marca, temos o drip personalizado em outros anúncios da loja.
