@@ -9,6 +9,26 @@ Ponto de partida para quem precisa das artes de produto (projeto do site, loja, 
 - Vale sempre a maior versão (`_v<n>`). Versões antigas vão para `_arquivo/` dentro da pasta.
 - Status: **pronto** (arte entregue, ainda não está no site) ou **no ar** (já publicado). Quando o site publicar um produto, avise o projeto Drip Coffee Label para mudar o status aqui.
 
+## Avisos para o projeto do site (Online)
+
+### 31/12/2026: artes prontas que ainda não estão em driplabel.bloomingclub.com.br/modelos/
+Comparação do catálogo da Drip com o site no ar. São 29 artes aprovadas, com arte final e mockup prontos. Ainda faltam a foto de venda, a ficha e a pasta `loja/`: não publicar antes de o material aparecer na tabela "Produtos" abaixo.
+
+Temas sem página no site:
+- Aniversário Infantil (13, com nome, idade, frase e data): Abraço de Recife, Rastro de Mergulho, Medalhão de Maré, Fashion, Pixel, Borboletas e Jardim Encantado (Branco Premium); Fazendinha, Grande Prêmio e Safari Baby (Kraft Premium); Super-herói, Astronauta e Futebol (Kraft Clássico).
+- Maternidade (6): Avião de Papel e Concha Berço (Branco Premium); Safári e Móbile de Cafeeiro (Kraft Premium); Ursinho com Bule e Coelhinho na Manta (Kraft Clássico).
+- Aniversário adulto (4): Xícara de Porcelana e Boas Conversas (Branco Premium); Lado B e Década Nova (Kraft Premium).
+
+Artes que faltam em páginas que já existem (todas em Kraft Clássico):
+- Café&Café (4): Coado não mexido, Placa do café, Ingresso cafezim e Carregando.
+- Casamento (1): Bem-casado.
+- Formatura (1): Microlote do Formando, para qualquer curso.
+
+O que o projeto do site pode adiantar:
+- Prever as páginas de Aniversário Infantil, Maternidade e Aniversário adulto. Hoje os filtros "Aniversário" e "Chá de bebê e nascimento" só trazem o Branco Premium personalizado.
+- Dizer ao projeto Drip Coffee Label em que formato precisa das artes para a prévia com nome e data.
+- Kit de Natal ainda aparece na galeria com selo "Novo". O produto é de época e volta no fim de 2027: confirmar com o Adriano se sai do ar agora.
+
 ## Produtos
 
 | Código | Produto | Linha | Status no site | Pasta do site | Vídeo para o site | Atualizado |
