@@ -25,7 +25,7 @@ Status: **no ar** em driplabel.bloomingclub.com.br/modelos/ desde 31/12/2026 (co
 
 Ajustes pedidos no FORMATO-DAS-ARTES.md, nos PDF de produção do Drive (mesmo nome, arquivo novo):
 - Grande Prêmio: feito. O 5 saiu do desenho e a idade entra viva no círculo do carro, nas medidas pedidas. A prévia do site já faz assim. Ao importar de novo, o PDF agora tem duas linhas "5" (número grande e carro): tirar o bloco `novos` do modelo e tratar a segunda linha.
-- Jardim Encantado: feito nas medidas do site (largura 25 mm, centro em 43,5 mm).
+- Jardim Encantado: feito no PDF e no site. Frase e data desceram para o espaço acima da xícara (centro em 50 mm, largura 34 mm, linhas de base em 98,5 e 103,5 mm); nada a importar.
 - Coelhinho na Manta: feito, sem os traços ao lado do nome, nome centrado em 50 mm e data em Lato Black. **O site precisa importar o PDF novo:** o limite de 7 letras sai, largura máxima do nome 76 mm (nome longo encolhe; testado com Valentina e Maria Eduarda).
 - Microlote do Formando e Década Nova: nada a mudar no arquivo. Valem as regras do site (nome e sobrenome, curso como campo; idades redondas de 20 a 90).
 
