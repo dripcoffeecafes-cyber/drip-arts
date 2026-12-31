@@ -11,23 +11,25 @@ Ponto de partida para quem precisa das artes de produto (projeto do site, loja, 
 
 ## Avisos para o projeto do site (Online)
 
-### 31/12/2026: artes prontas que ainda não estão em driplabel.bloomingclub.com.br/modelos/
-Comparação do catálogo da Drip com o site no ar. São 29 artes aprovadas, com arte final e mockup prontos. Ainda faltam a foto de venda, a ficha e a pasta `loja/`: não publicar antes de o material aparecer na tabela "Produtos" abaixo.
+### 31/12/2026: as 29 artes prontas estão no ar
+Status: **no ar** em driplabel.bloomingclub.com.br/modelos/ desde 31/12/2026 (conferido página por página), com simulação identificada. A foto real entra quando existir e não segura a publicação. Formato dos arquivos e numeração das artes: `artes/FORMATO-DAS-ARTES.md`, no repositório drip-site.
 
-Temas sem página no site:
-- Aniversário Infantil (13, com nome, idade, frase e data): Abraço de Recife, Rastro de Mergulho, Medalhão de Maré, Fashion, Pixel, Borboletas e Jardim Encantado (Branco Premium); Fazendinha, Grande Prêmio e Safari Baby (Kraft Premium); Super-herói, Astronauta e Futebol (Kraft Clássico).
-- Maternidade (6): Avião de Papel e Concha Berço (Branco Premium); Safári e Móbile de Cafeeiro (Kraft Premium); Ursinho com Bule e Coelhinho na Manta (Kraft Clássico).
-- Aniversário adulto (4): Xícara de Porcelana e Boas Conversas (Branco Premium); Lado B e Década Nova (Kraft Premium).
+| Página no site | Código no site | Artes | Status |
+|---|---|---|---|
+| aniversario-infantil | DCL-PD-INF | 13: Jardim Encantado, Abraço de Recife, Rastro de Mergulho, Medalhão de Maré, Fashion, Pixel, Borboletas, Fazendinha, Grande Prêmio, Safari Baby, Super-herói, Astronauta, Futebol | no ar |
+| maternidade | DCL-PD-MAT | 6: Concha Berço, Avião de Papel, Safári, Móbile de Cafeeiro, Ursinho com Bule, Coelhinho na Manta | no ar |
+| aniversario | DCL-PD-ANI | 4: Xícara de Porcelana, Boas Conversas, Lado B, Década Nova | no ar |
+| cafe-e-cafe | DCL-PD-CAF | 4: Coado não mexido, Placa do café, Ingresso cafezim, Carregando | no ar |
+| casamento | DCL-PD-CAS | 1: Bem-casado | no ar |
+| formatura | DCL-PD-FOR | 1: Microlote do Formando | no ar |
 
-Artes que faltam em páginas que já existem (todas em Kraft Clássico):
-- Café&Café (4): Coado não mexido, Placa do café, Ingresso cafezim e Carregando.
-- Casamento (1): Bem-casado.
-- Formatura (1): Microlote do Formando, para qualquer curso.
+Ajustes pedidos no FORMATO-DAS-ARTES.md, nos PDF de produção do Drive (mesmo nome, arquivo novo):
+- Grande Prêmio: feito. O 5 saiu do desenho e a idade entra viva no círculo do carro, nas medidas pedidas. A prévia do site já faz assim. Ao importar de novo, o PDF agora tem duas linhas "5" (número grande e carro): tirar o bloco `novos` do modelo e tratar a segunda linha.
+- Jardim Encantado: feito nas medidas do site (largura 25 mm, centro em 43,5 mm).
+- Coelhinho na Manta: feito, sem os traços ao lado do nome, nome centrado em 50 mm e data em Lato Black. **O site precisa importar o PDF novo:** o limite de 7 letras sai, largura máxima do nome 76 mm (nome longo encolhe; testado com Valentina e Maria Eduarda).
+- Microlote do Formando e Década Nova: nada a mudar no arquivo. Valem as regras do site (nome e sobrenome, curso como campo; idades redondas de 20 a 90).
 
-O que o projeto do site pode adiantar:
-- Prever as páginas de Aniversário Infantil, Maternidade e Aniversário adulto. Hoje os filtros "Aniversário" e "Chá de bebê e nascimento" só trazem o Branco Premium personalizado.
-- Dizer ao projeto Drip Coffee Label em que formato precisa das artes para a prévia com nome e data.
-- Kit de Natal ainda aparece na galeria com selo "Novo". O produto é de época e volta no fim de 2027: confirmar com o Adriano se sai do ar agora.
+Pendente no site: o Kit de Natal ainda aparecia na galeria com selo "Novo". O produto é de época e volta no fim de 2027: confirmar com o Adriano se sai do ar agora.
 
 ## Produtos
 
